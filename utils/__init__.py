@@ -1,10 +1,10 @@
 import re
 
-from tabulate import tabulate
+#from tabulate import tabulate
 from typing import Type
 
 class AOC:
-    def __init__(self, file, example):
+    def __init__(self, file, example: bool):
       day = re.findall(r"day(\d+)-(\d+).+", file)[0]
       if example:
           self.input = open(f"day{day[0]}-example.txt")
@@ -22,5 +22,6 @@ number_text = {
   "six": 6,
   "seven": 7,
   "eight": 8,
-  "nine": 9
+  "nine": 9,
+  "zero": 0
 }
